@@ -1,0 +1,118 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    background-color: beige;
+    margin: 0;
+}
+
+.container{
+    overflow: hidden;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    display: flex;
+    padding: 40px 0;
+}
+
+.white_box{
+      background-color: white;   /* ეს თუ არ არის — ვერ დაინახავ */
+  
+    padding: 40px;
+    border-radius: 24px;
+    gap: 40px;
+      max-width: 736px;
+    width: 100%;
+
+    img{
+    width: 100%;
+    height: 200px;
+    }
+    h1{
+        font-size: 40px;
+    }
+    p{
+        font-size: 16px;
+    }
+    .pink_box{
+        background-color: #FFF7FB;
+        width: 656px;
+        height: 180px;
+        gap: 16px;
+          margin: 24px 0;
+
+    }
+    .pink_box ul {
+    padding-left: 0;
+    list-style-position: inside;
+}
+.pink_box h2 {
+    color: #7b284f;
+    font-size: 20px;
+    margin-bottom: 8px;
+}
+
+.pink_box p {
+    font-size: 14px;
+    color: #555;
+}
+
+.ingredients h2 {
+    color: #854632;
+    font-size: 28px;
+}
+
+.ingredients ul {
+    width: 656px;
+    gap: 8px;
+}
+.ingredients {
+    margin-bottom: 25px;
+}
+
+.instructions h2{
+    color: #854632;
+    font-size: 28px;
+}
+.instructions ul{width: 656px;
+    height: 280px;
+    font-size: 16px;
+
+}
+hr {
+    border: none;
+    height: 1px;
+    background-color: #E3DDD7;
+    
+    margin-top: 8px; 
+}
+
+ h3{
+    color: #854632;
+    font-size: 28px;
+
+}
+.nutrition p{
+    font-size: 16px;
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+table tr {
+    border-bottom: 1px solid #ddd;
+}
+
+table tr:last-child {
+    border-bottom: none; 
+}
+
+table td {
+    padding: 12px 0;
+}
+}
+ 
